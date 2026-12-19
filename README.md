@@ -90,15 +90,16 @@ Não sei por onde começar. Me guie como mentor antes de sugerir comandos.
 
 ![Resposta inicial sobre o servidor Ubuntu](docs/images/print-02-resposta-inicial.jpg)
 
-![Perguntas de contexto feitas pelo agente](docs/images/print-03-perguntas-contexto.png)
+![Diagnóstico inicial do agente como mentor](docs/images/print-05-mentor-diagnostico.jpg)
+
 
 ### 3. Condução como mentor (o que já sabemos, o que descobrir e verificações defensivas)
 
-![Prompt solicitando condução como mentor](docs/images/print-04-prompt-mentor.jpg)
-
-![Diagnóstico inicial do agente como mentor](docs/images/print-05-mentor-diagnostico.jpg)
+![Perguntas de contexto feitas pelo agente](docs/images/print-03-perguntas-contexto.png)
 
 ![Três primeiras verificações defensivas e próximos passos](docs/images/print-06-mentor-verificacoes.jpg)
+
+![Prompt solicitando condução como mentor](docs/images/print-04-prompt-mentor.jpg)
 
 ---
 
